@@ -10,4 +10,4 @@ Welcome to the RimWorld-ru wiki!
 
 3. Если вы видите в коде строки `.label`, это значит, что слово/словосочетание (скорее всего название предмета или животного) в переводе должно быть написано с маленькой буквы и без точки.
 
-Подробнее об этом - в статье по [инъекциям](https://github.com/Ludeon/RimWorld-ru/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BD%D1%8A%D0%B5%D0%BA%D1%86%D0%B8%D0%B9).
+Инструкции по [форматированию инъекций](https://github.com/Ludeon/RimWorld-ru/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%BD%D1%8A%D0%B5%D0%BA%D1%86%D0%B8%D0%B9) и [переводу в новый формат](https://github.com/Ludeon/RimWorld-ru/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4-%D0%B2-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82) кода.
