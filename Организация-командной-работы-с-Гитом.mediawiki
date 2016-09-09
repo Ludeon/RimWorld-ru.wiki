@@ -30,7 +30,7 @@ git pull</pre>
 </li>
 
 <li> Создайте отдельную локальную ветку для своих изменений. Позаботьтесь о названии: оно должно быть таким, чтобы отражать то, над чем вы работаете (например, translate-production-buildings): 
-<pre>git checkout -b translate-production-buildings.</pre>
+<pre>git checkout -b translate-production-buildings</pre>
 </li>
 
 <li> 
