@@ -48,8 +48,8 @@ git checkout <имя ветки></pre>
 git pull</pre>
 </li>
 
-<li> Создайте отдельную локальную ветку для своих изменений. Позаботьтесь о названии: оно должно быть таким, чтобы отражать то, над чем вы работаете (например, translate-production-buildings): 
-<pre>git checkout -b translate-production-buildings</pre>
+<li> Создайте отдельную локальную ветку для своих изменений. Позаботьтесь о названии: оно должно быть таким, чтобы отражать то, над чем вы работаете (например, production-buildings): 
+<pre>git checkout -b production-buildings</pre>
 </li>
 
 <li> 
@@ -69,14 +69,16 @@ git commit -m "<сообщение коммита>"</pre>
 * Точку в конце заголовка не ставить.
 Сообщение должно быть кратким. Должно быть понятно, что сделано в данном конкретном коммите. Можно (и нужно) вместо одного большого коммита делать несколько небольших, но логически завязанных, каждый на свою задачу или подзадачу.
 Пример хорошего сообщения: 
-<pre>Fix #42, component translation</pre>
+<pre>Fix #42 component label</pre>
+<pre>Solve #43. Add shotgun description</pre>
+
 </li>
 
 <li> После завершения запланированных работ залейте свой ветку на GitHub:
-<pre>git push origin translate-production-buildings</pre>
+<pre>git push origin production-buildings</pre>
 </li>
 
-<li> На гитхабе создайте пул-реквест во вкладке "Pull requests". Выберите в качестве основной ветки - текущую рабочую (например Alfa-15-Clean), а в качестве сравниваемой - вашу translate-production-buildings. Жмите на зелёную кнопку ). После этого во вкладке "Pull requests" должен быть виден созданный пул-реквест.
+<li> На гитхабе создайте пул-реквест во вкладке "Pull requests". Выберите в качестве основной ветки - текущую рабочую (например Alfa-15-Clean), а в качестве сравниваемой - вашу production-buildings. Жмите на зелёную кнопку ). После этого во вкладке "Pull requests" должен быть виден созданный пул-реквест.
 </li>
 
 <li> Ждите, пока народ раскритикует ваши изменения. После каждого исправления делайте пункты 5 и 6. Создавать пул-реквесты при этом не надо! Все новые коммиты отобразятся в том же пул-реквесте.
@@ -85,9 +87,9 @@ git commit -m "<сообщение коммита>"</pre>
 <li> Если проблем нет, ответственный человек нажмёт заветную кнопку "Merge pull request", и ваши изменения залиты в рабочую ветку. Ура!
 </li>
 
-<li> Удалите теперь уже ненужную ветку translate-production-buildings локально и с сервера:
-<pre>git branch -d translate-production-buildings
-git push origin --delete translate-production-buildings</pre>
+<li> Удалите теперь уже ненужную ветку production-buildings локально и с сервера:
+<pre>git branch -d production-buildings
+git push origin --delete production-buildings</pre>
 </li>
 
 </ol>
