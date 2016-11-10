@@ -73,7 +73,6 @@ git commit -m "<сообщение коммита>"</pre>
 Примеры хороших сообщений: 
 <pre>Fix #42 component label</pre>
 <pre>Solve #43. Add shotgun description</pre>
-
 </li>
 <li> После завершения запланированных работ залейте свой ветку на GitHub:
 <pre>git push origin production-buildings</pre>
