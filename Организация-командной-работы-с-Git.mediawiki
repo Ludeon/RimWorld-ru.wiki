@@ -49,6 +49,9 @@ git pull</pre>
 
 <li> Создайте отдельную локальную ветку для своих изменений. Позаботьтесь о названии: оно должно быть таким, чтобы отражать то, над чем вы работаете (например, production-buildings): 
 <pre>git checkout -b production-buildings</pre>
+Также удобно именовать ветки соответственно issue, которому она посящена:
+<pre>git checkout -b 625-DamageEvents</pre>
+
 </li>
 
 <li> 
