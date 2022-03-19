@@ -50,7 +50,6 @@
     * CheatedOnMe
     * GotMarried
     * HoneymoonPhase
-
     * все значения поля ThoughtDef.thoughtToMake:
         * InsultedMood
         * KindWordsMood
@@ -61,12 +60,10 @@
         * CheatedOnMeMood
         * DivorcedMeMood
         * RejectedMyProposalMood
-  
     * все значения поля PawnRelationDef.soldThoughts:
         * SoldMyLovedOne
         * SoldMyBondedAnimal
         * SoldMyBondedAnimalMood
-
     * RescuedMe
     * FailedToRescueRelative
     * RescuedRelative
