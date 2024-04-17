@@ -12,7 +12,7 @@ https://desktop.github.com/
 
 Клиент сразу запустится и вы увидите что-то такое:
 
-<img width="720" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/35163a32-740c-48dd-916d-5ce81fbea410">
+<img alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/35163a32-740c-48dd-916d-5ce81fbea410">
 
 # Создание форка
 
@@ -37,7 +37,7 @@ https://desktop.github.com/
 
 Тут же нам предложат подключить аккаунт 
 
-<img width="377" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/83315501-98d9-4e72-b326-f659cbfec396">
+<img alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/83315501-98d9-4e72-b326-f659cbfec396">
 
 Выбираем подключение через браузер
 
@@ -45,7 +45,7 @@ https://desktop.github.com/
 
 У меня открылся Google Chrome и сразу предлагает отратно открыть приложение. Соглашаемся
 
-<img width="463" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/71666a49-1b91-4d5b-a833-a7d5dd02616b">
+<img alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/71666a49-1b91-4d5b-a833-a7d5dd02616b">
 
 Откроется окно со списком репозиториев на вашем аккаунте. Будут перечисленны как публичные, так и приватные репозитории. Находим форк перевода и нажимаем `Clone`
 
@@ -53,11 +53,11 @@ https://desktop.github.com/
 
 После непродолжительного процесса скачивания программа поймёт, что вы склонировали не просто репозитория, а форк от другого репозитория, и спросит вас, как вы планируете работать с этим репозиторием: вносить изменения в главный репозиторий или работать только со своей копией. Выбираем первый пункт и программа будет нам помогать выполнять некоторые шаги без необходимости заходить на GitHub.
 
-<img width="355" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/a36e2e3f-e3a2-48ca-8125-37e7d4a52afc">
+<img alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/a36e2e3f-e3a2-48ca-8125-37e7d4a52afc">
 
 Теперь ваш клиент выглядит вот так:
 
-<img width="720" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/10c62db3-8d09-4ae9-94e0-ed2d82691548">
+<img alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/10c62db3-8d09-4ae9-94e0-ed2d82691548">
 
 Возможно, у вас на интерфейсе будет ещё такая панелька:
 
