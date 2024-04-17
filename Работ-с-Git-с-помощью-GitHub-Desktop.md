@@ -56,12 +56,13 @@ https://desktop.github.com/
 
 Теперь ваш клиент выглядит вот так:
 
-![image](https://github.com/Ludeon/RimWorld-ru/assets/4933297/1f3e64e1-95b8-4ff1-91dc-d8a971df7fb9)
-
-Или вот так
-
 <img width="720" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/10c62db3-8d09-4ae9-94e0-ed2d82691548">
 
+Возможно, у вас на интерфейсе будет ещё такая панелька:
+
+![image](https://github.com/Ludeon/RimWorld-ru/assets/4933297/12e3a2f9-1a8a-40e2-afa8-9057d3ec07a5)
+
+Игнорируйте её, она со временем пропадёт, когда программа поймёт, что вы ещё не вносили никаких изменений в главный репозиторий.
 
 # Элементы интерфейса
 
