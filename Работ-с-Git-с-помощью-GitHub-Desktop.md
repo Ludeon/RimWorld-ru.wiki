@@ -12,7 +12,7 @@ https://desktop.github.com/
 
 Клиент сразу запустится и вы увидите что-то такое:
 
-<img style="border:3px solid #FF0000" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/35163a32-740c-48dd-916d-5ce81fbea410">
+<img alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/35163a32-740c-48dd-916d-5ce81fbea410">
 
 # Создание форка
 
@@ -59,6 +59,11 @@ https://desktop.github.com/
 
 <img alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/10c62db3-8d09-4ae9-94e0-ed2d82691548">
 
+В под надписью `No local changes` есть 3 панельки:
+- Открыть папку с репозиторием в Visual Studio Code
+- Открыть папку с репозиторием в Проводнике
+- Открыть репозиторий на GitHub (откроется ссылка на главный репозиторий, а не на ваш форк)
+
 Возможно, у вас на интерфейсе будет ещё такая панелька:
 
 ![image](https://github.com/Ludeon/RimWorld-ru/assets/4933297/12e3a2f9-1a8a-40e2-afa8-9057d3ec07a5)
@@ -66,7 +71,9 @@ https://desktop.github.com/
 Игнорируйте её, она со временем пропадёт, когда программа поймёт, что вы ещё не вносили никаких изменений в главный репозиторий.
 
 # Элементы интерфейса
+Тут я создал искусственный пример, на котором опишу, как выглядят основные элементы интерфейса после внесения изменений до коммита.
 
+![image](https://github.com/Ludeon/RimWorld-ru/assets/4933297/c61b5139-1bce-4c90-86f0-e3165bd745b7)
 
 
 # Создание ветки
