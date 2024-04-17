@@ -85,9 +85,7 @@ https://desktop.github.com/
 
 ![image](https://github.com/Ludeon/RimWorld-ru/assets/4933297/6bd44699-43c4-460d-b628-daa85c8b73af)
 
-<img width="200" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/6bd44699-43c4-460d-b628-daa85c8b73af">
-
 Не нужно ничего нажимать тут, достаточно в клиенте нажать кнопку Fetch origin и так как при клонировании мы выбрали пункт "вносить изменения в главный репозиторий", то эта действия автоматическо подтянет изменения в наш форк.
 
-<img width="191" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/25f82d47-2318-47d4-8019-077d924e6978">
+<img alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/25f82d47-2318-47d4-8019-077d924e6978">
 
