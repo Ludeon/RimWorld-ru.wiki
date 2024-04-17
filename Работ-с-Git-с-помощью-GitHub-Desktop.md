@@ -103,6 +103,7 @@ https://desktop.github.com/
 **ВНИМАНИЕ:** Перед созданием ветки, убедитесь, что ваша текущая ветка - `master`.
 
 Для создания новой ветки, нажмите на кнопку **8**, а затем `New Branch`
+
 <img width="276" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/189b4a57-9da3-4ab1-8cd8-87e4cd958dca">
 
 Вводим в поле имя новой ветки
