@@ -12,7 +12,7 @@ https://desktop.github.com/
 
 Клиент сразу запустится и вы увидите что-то такое:
 
-<img border="2" alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/35163a32-740c-48dd-916d-5ce81fbea410">
+<img style='border:3px solid #FF0000' alt="image" src="https://github.com/Ludeon/RimWorld-ru/assets/4933297/35163a32-740c-48dd-916d-5ce81fbea410">
 
 # Создание форка
 
